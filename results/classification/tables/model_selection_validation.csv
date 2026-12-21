@@ -1,0 +1,5 @@
+model,cv_roc_auc,cv_roc_auc_std,oof_pr_auc,thr_opt,f1@thr,precision@thr,recall@thr,specificity@thr
+RandomForest,0.761,0.0066,0.5224,0.64,0.4992,0.6298,0.4134,0.9607
+AdaBoost,0.7596,0.0075,0.5217,0.3,0.5014,0.5829,0.4399,0.9491
+LogisticRegression,0.7585,0.0076,0.484,0.72,0.4879,0.5877,0.4171,0.9527
+DecisionTree,0.754,0.0075,0.508,0.67,0.496,0.6185,0.4139,0.9587

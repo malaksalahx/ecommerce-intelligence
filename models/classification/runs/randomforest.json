@@ -1,0 +1,54 @@
+{
+  "task": "classification",
+  "family": "bagging",
+  "extension": true,
+  "params": {
+    "n_estimators": 200,
+    "min_samples_leaf": 20,
+    "max_features": "sqrt",
+    "class_weight": "balanced_subsample"
+  },
+  "threshold_f1_opt": 0.64,
+  "test_thr_050": {
+    "threshold": 0.5,
+    "accuracy": 0.8503331624807791,
+    "precision": 0.46627131208302447,
+    "recall": 0.5143090760425184,
+    "specificity": 0.9047177926288625,
+    "f1": 0.4891135303265941,
+    "f1_macro": 0.7007187722360935,
+    "roc_auc": 0.7570268274447514,
+    "pr_auc": 0.5094321982477642,
+    "TN": 13673,
+    "FP": 1440,
+    "FN": 1188,
+    "TP": 1258
+  },
+  "test_thr_opt": {
+    "threshold": 0.64,
+    "accuracy": 0.8848453784384076,
+    "precision": 0.6352040816326531,
+    "recall": 0.4071954210956664,
+    "specificity": 0.9621517898497982,
+    "f1": 0.4962630792227205,
+    "f1_macro": 0.7156276815866689,
+    "roc_auc": 0.7570268274447514,
+    "pr_auc": 0.5094321982477642,
+    "TN": 14541,
+    "FP": 572,
+    "FN": 1450,
+    "TP": 996
+  },
+  "train_time_s": 22.428105845000005,
+  "inference_ms_per_1000": 22.44529306908241,
+  "size_kb": 37565.1044921875,
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "file": "randomforest.joblib",
+  "file_size_kb": 15736.8,
+  "name": "RandomForest"
+}

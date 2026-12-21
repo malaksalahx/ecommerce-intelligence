@@ -1,0 +1,26 @@
+{
+  "task": "regression",
+  "family": "linear",
+  "extension": false,
+  "params": {
+    "alpha": 10
+  },
+  "test": {
+    "MAE": 5.087375757956221,
+    "MSE": 62.00736496063798,
+    "RMSE": 7.874475535592068,
+    "R2": 0.2885793157632195
+  },
+  "train_time_s": 0.16830400300000292,
+  "inference_ms_per_1000": 1.56021183849054,
+  "size_kb": 5.6572265625,
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "file": "ridge.joblib",
+  "file_size_kb": 3.0,
+  "name": "Ridge"
+}

@@ -1,0 +1,6 @@
+model,roc_auc,roc_auc,f1,f1,recall,recall
+variant,Unnamed: 1_level_2,Unnamed: 2_level_2,Unnamed: 3_level_2,Unnamed: 4_level_2,Unnamed: 5_level_2,Unnamed: 6_level_2
+original,0.7581,0.7535,0.4546,0.4585,0.5665,0.5487
+engineered,0.7585,0.7546,0.4528,0.4541,0.567,0.5657
+original + SelectK(15),0.757,0.7534,0.4549,0.4527,0.5651,0.5655
+engineered + SelectK(20),0.7577,0.7544,0.4537,0.4549,0.5656,0.5633

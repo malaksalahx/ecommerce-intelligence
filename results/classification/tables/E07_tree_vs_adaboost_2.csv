@@ -1,0 +1,5 @@
+run,roc_auc,pr_auc,f1,recall,specificity,fit_time_s
+DecisionTree | default,0.6276,0.2137,0.355,0.3729,0.8822,2.7956
+DecisionTree | tuned,0.754,0.4952,0.456,0.5614,0.8537,1.0397
+AdaBoost | default,0.7514,0.4899,0.4485,0.3145,0.9858,7.5125
+AdaBoost | tuned,0.7596,0.5227,0.4541,0.3184,0.9865,124.1345

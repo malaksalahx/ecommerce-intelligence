@@ -1,0 +1,96 @@
+{
+ "regression|HistGB (selected)|missing": 0.3,
+ "regression|HistGB (selected)|noise": 0.5,
+ "regression|HistGB (selected)|extreme": 0.1,
+ "regression|Ridge (comparison)|missing": null,
+ "regression|Ridge (comparison)|noise": 1.0,
+ "regression|Ridge (comparison)|extreme": 0.01,
+ "classification|RandomForest (selected)|missing": 0.5,
+ "classification|RandomForest (selected)|noise": 1.0,
+ "classification|RandomForest (selected)|extreme": 0.1,
+ "classification|LogisticRegression (comparison)|missing": 0.5,
+ "classification|LogisticRegression (comparison)|noise": 1.0,
+ "classification|LogisticRegression (comparison)|extreme": 0.05,
+ "flag_share": [
+  [
+   "extreme",
+   0.0,
+   0.0892
+  ],
+  [
+   "extreme",
+   0.01,
+   0.0981
+  ],
+  [
+   "extreme",
+   0.05,
+   0.1356
+  ],
+  [
+   "extreme",
+   0.1,
+   0.1817
+  ],
+  [
+   "extreme",
+   0.2,
+   0.2738
+  ],
+  [
+   "missing",
+   0.0,
+   0.0892
+  ],
+  [
+   "missing",
+   0.05,
+   0.083
+  ],
+  [
+   "missing",
+   0.1,
+   0.0777
+  ],
+  [
+   "missing",
+   0.2,
+   0.0657
+  ],
+  [
+   "missing",
+   0.3,
+   0.0545
+  ],
+  [
+   "missing",
+   0.5,
+   0.0351
+  ],
+  [
+   "noise",
+   0.0,
+   0.0892
+  ],
+  [
+   "noise",
+   0.1,
+   0.0888
+  ],
+  [
+   "noise",
+   0.25,
+   0.0922
+  ],
+  [
+   "noise",
+   0.5,
+   0.1069
+  ],
+  [
+   "noise",
+   1.0,
+   0.1695
+  ]
+ ]
+}

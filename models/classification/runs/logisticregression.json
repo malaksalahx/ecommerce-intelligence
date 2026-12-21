@@ -1,0 +1,52 @@
+{
+  "task": "classification",
+  "family": "linear",
+  "extension": false,
+  "params": {
+    "C": 0.01,
+    "class_weight": "balanced"
+  },
+  "threshold_f1_opt": 0.72,
+  "test_thr_050": {
+    "threshold": 0.5,
+    "accuracy": 0.8128595022495586,
+    "precision": 0.38148984198645597,
+    "recall": 0.552739165985282,
+    "specificity": 0.8549593065572686,
+    "f1": 0.45141903171953257,
+    "f1_macro": 0.669303308773801,
+    "roc_auc": 0.7512133045800133,
+    "pr_auc": 0.47133837733413253,
+    "TN": 12921,
+    "FP": 2192,
+    "FN": 1094,
+    "TP": 1352
+  },
+  "test_thr_opt": {
+    "threshold": 0.72,
+    "accuracy": 0.8767583575374451,
+    "precision": 0.583729216152019,
+    "recall": 0.401880621422731,
+    "specificity": 0.9536160921061337,
+    "f1": 0.47602905569007264,
+    "f1_macro": 0.7030977858804048,
+    "roc_auc": 0.7512133045800133,
+    "pr_auc": 0.47133837733413253,
+    "TN": 14412,
+    "FP": 701,
+    "FN": 1463,
+    "TP": 983
+  },
+  "train_time_s": 0.4384974600000078,
+  "inference_ms_per_1000": 1.042823907967201,
+  "size_kb": 7.353515625,
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "file": "logisticregression.joblib",
+  "file_size_kb": 3.4,
+  "name": "LogisticRegression"
+}

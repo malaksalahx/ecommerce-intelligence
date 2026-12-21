@@ -1,0 +1,6 @@
+,customer_state,estimated_delivery_days,purchase_month,avg_freight_per_item,approval_time_minutes,purchase_year,mean_actual,mean_pred
+Q1 fastest,-0.77,-1.83,-0.55,-1.32,-0.15,-0.11,4.0,7.4
+Q2,-0.34,-0.74,-0.52,-0.25,-0.05,-0.18,7.2,10.2
+Q3,0.32,0.35,-0.05,0.09,-0.06,-0.09,9.8,12.8
+Q4,1.2,0.95,0.54,0.27,0.06,0.0,14.2,15.3
+Q5 slowest,1.97,1.58,1.48,0.58,0.1,0.03,27.1,18.2

@@ -1,0 +1,5 @@
+run,roc_auc,pr_auc,f1,recall,specificity,fit_time_s
+LogisticRegression | default,0.7575,0.485,0.4562,0.3378,0.9769,1.106
+DecisionTree | default,0.6276,0.2137,0.355,0.3729,0.8822,2.7956
+AdaBoost | default,0.7514,0.4899,0.4485,0.3145,0.9858,7.5125
+RandomForest | default,0.7481,0.5056,0.4607,0.3297,0.9836,23.7843

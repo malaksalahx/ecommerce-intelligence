@@ -1,0 +1,4 @@
+variant,n_dims,time_s,silhouette,davies_bouldin,calinski_harabasz
+no PCA (5 features),5,0.24,0.320,0.975,34306.924
+PCA 90% variance,4,0.21,0.374,0.925,43830.104
+PCA 2 components,2,0.28,0.384,0.808,78108.007

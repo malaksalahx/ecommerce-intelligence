@@ -1,0 +1,9 @@
+month,red_input_features,amber_input_features,performance_status,prediction_drift_status,flag_rate_change,flag_rate_status,overall
+201801,-,-,green,green,0.3140711010772468,red,red
+201802,-,"delivery_days, delay_days",green,amber,1.3823951404028545,red,red
+201803,"avg_freight_per_item, delay_days","total_freight, delivery_days, is_late",green,amber,2.0624075521533367,red,red
+201804,"total_freight, avg_freight_per_item",-,red,green,-0.049774259005665566,green,red
+201805,"total_freight, avg_freight_per_item",delivery_days,green,green,0.17678407960199016,amber,red
+201806,"total_freight, avg_freight_per_item, delivery_days, delay_days",-,red,red,-0.4353151137633079,red,red
+201807,"total_freight, avg_freight_per_item, delivery_days",-,red,red,-0.40376921279285516,red,red
+201808,"total_freight, avg_freight_per_item, delivery_days, delay_days",-,red,amber,-0.3546816641430529,red,red

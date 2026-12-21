@@ -1,0 +1,137 @@
+{
+  "task": "clustering",
+  "title": "Customer segmentation",
+  "selected_model": "KMeans++ (5 features, IQR-capped)",
+  "selection_rule": "5 behavioural features (incl. freight and basket size) give more actionable segments; scores of models in different feature spaces are not directly comparable",
+  "models": {
+    "KMeans++ (RFM, log-scaled)": {
+      "family": "kmeans",
+      "extension": false,
+      "params": {
+        "k": 4,
+        "init": "k-means++",
+        "n_init": 10
+      },
+      "description": "Recency standardised; frequency and monetary log1p + standardised -> K-Means++ (k=4).",
+      "input_columns": [
+        "recency",
+        "frequency",
+        "monetary"
+      ],
+      "segment_names": {
+        "2": "Repeat customers",
+        "1": "Inactive customers",
+        "0": "Recent high spenders",
+        "3": "Recent low spenders"
+      },
+      "scores": {
+        "silhouette": 0.36815424807003233,
+        "davies_bouldin": 0.7822518698368766,
+        "calinski_harabasz": 69339.41827178508
+      },
+      "pca_explained_variance": [
+        0.3832,
+        0.3324
+      ],
+      "n_iter": 12,
+      "inertia": 86756.9121525056,
+      "train_time_s": 0.31897276900008364,
+      "size_kb": 367.931640625,
+      "file": "kmeans_rfm_log_scaled.joblib",
+      "file_size_kb": 44.8
+    },
+    "KMeans++ (5 features, IQR-capped)": {
+      "family": "kmeans",
+      "extension": false,
+      "params": {
+        "k": 5,
+        "init": "k-means++",
+        "n_init": 10
+      },
+      "description": "IQR-capping of recency, monetary and freight -> StandardScaler -> K-Means++ (k=5).",
+      "input_columns": [
+        "recency",
+        "frequency",
+        "monetary",
+        "avg_freight_per_order",
+        "avg_items_per_order"
+      ],
+      "segment_names": {
+        "3": "Repeat customers",
+        "2": "Large multi-item orders",
+        "0": "Higher-value single-order customers",
+        "1": "Recent low spenders",
+        "4": "Inactive low spenders"
+      },
+      "scores": {
+        "silhouette": 0.3203242572471205,
+        "davies_bouldin": 0.9751484819640215,
+        "calinski_harabasz": 34306.92432369085
+      },
+      "pca_explained_variance": [
+        0.3426,
+        0.2064
+      ],
+      "n_iter": 8,
+      "inertia": 188985.02751641307,
+      "train_time_s": 0.4098776729999827,
+      "size_kb": 366.6259765625,
+      "file": "kmeans_5_features_iqr_capped.joblib",
+      "file_size_kb": 46.0
+    }
+  },
+  "train_stats": {
+    "recency": {
+      "median": 268.7208969907407,
+      "mean": 287.5713189194096,
+      "std": 152.5932648341026,
+      "min": 50.10394675925926,
+      "max": 763.2178240740741,
+      "q001": 52.14675574074074,
+      "q999": 742.6835185879626
+    },
+    "frequency": {
+      "median": 1.0,
+      "mean": 1.0334197390689603,
+      "std": 0.20909743968188563,
+      "min": 1.0,
+      "max": 15.0,
+      "q001": 1.0,
+      "q999": 3.0
+    },
+    "monetary": {
+      "median": 89.73,
+      "mean": 141.62147978748473,
+      "std": 215.69401386564587,
+      "min": 0.85,
+      "max": 13440.0,
+      "q001": 6.0,
+      "q999": 2299.9757199999995
+    },
+    "avg_freight_per_order": {
+      "median": 17.24,
+      "mean": 22.779203002641818,
+      "std": 21.459707169909258,
+      "min": 0.0,
+      "max": 1794.96,
+      "q001": 0.0,
+      "q999": 233.39364999999802
+    },
+    "avg_items_per_order": {
+      "median": 1.0,
+      "mean": 1.1395305305366574,
+      "std": 0.527074546889202,
+      "min": 1.0,
+      "max": 21.0,
+      "q001": 1.0,
+      "q999": 6.0
+    }
+  },
+  "seed": 42,
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  }
+}

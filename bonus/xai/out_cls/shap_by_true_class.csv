@@ -1,0 +1,9 @@
+,Positive reviews (mean Shapley),Negative reviews (mean Shapley)
+delivery_days,-0.005,0.06
+delay_days,-0.009,0.096
+is_late,-0.01,0.037
+is_multi_item_order,-0.008,0.011
+item_count,-0.006,0.009
+customer_state,0.004,0.005
+total_freight,0.002,0.007
+avg_freight_per_item,0.003,0.004

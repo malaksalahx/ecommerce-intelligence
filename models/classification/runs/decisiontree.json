@@ -1,0 +1,54 @@
+{
+  "task": "classification",
+  "family": "tree",
+  "extension": false,
+  "params": {
+    "max_depth": 5,
+    "min_samples_leaf": 100,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced"
+  },
+  "threshold_f1_opt": 0.67,
+  "test_thr_050": {
+    "threshold": 0.5,
+    "accuracy": 0.8211173757047668,
+    "precision": 0.3974623782826793,
+    "recall": 0.5506950122649223,
+    "specificity": 0.8648845364917621,
+    "f1": 0.4616966580976864,
+    "f1_macro": 0.6772165290283535,
+    "roc_auc": 0.7491856252805588,
+    "pr_auc": 0.4833130198692641,
+    "TN": 13071,
+    "FP": 2042,
+    "FN": 1099,
+    "TP": 1347
+  },
+  "test_thr_opt": {
+    "threshold": 0.67,
+    "accuracy": 0.881428327353494,
+    "precision": 0.6140350877192983,
+    "recall": 0.40065412919051513,
+    "specificity": 0.9592403890690134,
+    "f1": 0.48490846115784264,
+    "f1_macro": 0.7089557108209087,
+    "roc_auc": 0.7491856252805588,
+    "pr_auc": 0.4833130198692641,
+    "TN": 14497,
+    "FP": 616,
+    "FN": 1466,
+    "TP": 980
+  },
+  "train_time_s": 0.5834347059999914,
+  "inference_ms_per_1000": 1.079905290734677,
+  "size_kb": 11.20703125,
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "file": "decisiontree.joblib",
+  "file_size_kb": 5.2,
+  "name": "DecisionTree"
+}

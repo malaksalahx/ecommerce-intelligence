@@ -1,0 +1,37 @@
+case,feature,value,shapley_days,predicted,actual,base
+"Typical fast order, well predicted",estimated_delivery_days,11.811215277777778,-3.606,5.52,5.63,12.16
+"Typical fast order, well predicted",avg_freight_per_item,9.34,-2.11,5.52,5.63,12.16
+"Typical fast order, well predicted",customer_state,SP,-1.076,5.52,5.63,12.16
+"Typical fast order, well predicted",approval_time_minutes,51.53333333333333,-0.239,5.52,5.63,12.16
+"Typical fast order, well predicted",purchase_dayofweek,5,0.214,5.52,5.63,12.16
+"Typical fast order, well predicted",purchase_month,10,0.173,5.52,5.63,12.16
+"Typical fast order, well predicted",freight_to_price_ratio,0.1698181818181818,0.105,5.52,5.63,12.16
+"Typical fast order, well predicted",total_freight,9.34,-0.095,5.52,5.63,12.16
+"Typical fast order, well predicted",other,,-0.0,5.52,5.63,12.16
+"Slow order, under-predicted (largest error)",customer_state,BA,3.944,17.57,82.14,12.16
+"Slow order, under-predicted (largest error)",estimated_delivery_days,31.36283564814815,2.203,17.57,82.14,12.16
+"Slow order, under-predicted (largest error)",purchase_month,6,-1.607,17.57,82.14,12.16
+"Slow order, under-predicted (largest error)",purchase_year,2017,0.574,17.57,82.14,12.16
+"Slow order, under-predicted (largest error)",purchase_dayofweek,4,0.437,17.57,82.14,12.16
+"Slow order, under-predicted (largest error)",approval_time_minutes,13.75,-0.422,17.57,82.14,12.16
+"Slow order, under-predicted (largest error)",avg_item_price,34.0,-0.192,17.57,82.14,12.16
+"Slow order, under-predicted (largest error)",total_price,34.0,0.162,17.57,82.14,12.16
+"Slow order, under-predicted (largest error)",other,,0.316,17.57,82.14,12.16
+Over-predicted order,purchase_month,2,4.985,29.73,11.45,12.16
+Over-predicted order,customer_state,RJ,4.729,29.73,11.45,12.16
+Over-predicted order,estimated_delivery_days,31.532511574074075,2.396,29.73,11.45,12.16
+Over-predicted order,avg_freight_per_item,33.79,2.234,29.73,11.45,12.16
+Over-predicted order,avg_item_price,199.9,0.856,29.73,11.45,12.16
+Over-predicted order,purchase_dayofweek,3,0.746,29.73,11.45,12.16
+Over-predicted order,purchase_year,2018,0.692,29.73,11.45,12.16
+Over-predicted order,total_price,199.9,0.4,29.73,11.45,12.16
+Over-predicted order,other,,0.531,29.73,11.45,12.16
+Order with a long estimated delivery time,estimated_delivery_days,73.21075231481481,7.875,31.84,26.82,12.16
+Order with a long estimated delivery time,customer_state,MA,5.626,31.84,26.82,12.16
+Order with a long estimated delivery time,purchase_month,12,2.806,31.84,26.82,12.16
+Order with a long estimated delivery time,avg_freight_per_item,43.79,2.246,31.84,26.82,12.16
+Order with a long estimated delivery time,total_price,252.0,0.737,31.84,26.82,12.16
+Order with a long estimated delivery time,approval_time_minutes,40.766666666666666,-0.641,31.84,26.82,12.16
+Order with a long estimated delivery time,avg_item_price,252.0,0.523,31.84,26.82,12.16
+Order with a long estimated delivery time,total_freight,43.79,0.375,31.84,26.82,12.16
+Order with a long estimated delivery time,other,,0.137,31.84,26.82,12.16

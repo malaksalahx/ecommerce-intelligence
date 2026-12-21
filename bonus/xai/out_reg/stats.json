@@ -1,0 +1,67 @@
+{
+ "top10": {
+  "customer_state": 1.637,
+  "estimated_delivery_days": 1.623,
+  "purchase_month": 1.57,
+  "avg_freight_per_item": 0.998,
+  "approval_time_minutes": 0.535,
+  "purchase_year": 0.366,
+  "purchase_dayofweek": 0.263,
+  "avg_item_price": 0.152,
+  "total_price": 0.141,
+  "total_freight": 0.138
+ },
+ "spearman_vs_permutation_importance": 0.877,
+ "stability_global_spearman": 0.975,
+ "stability_local_pearson_median": 0.977,
+ "stability_top3_overlap_mean": 0.875,
+ "pdp_vs_shap_correlation": {
+  "estimated_delivery_days": 0.989,
+  "purchase_month": 0.989,
+  "avg_freight_per_item": 0.993
+ },
+ "deletion": [
+  {
+   "k_features_removed": 1,
+   "top_k_by_shap": 2.959,
+   "random_k": 0.597,
+   "bottom_k_by_shap": 0.0
+  },
+  {
+   "k_features_removed": 2,
+   "top_k_by_shap": 3.573,
+   "random_k": 0.856,
+   "bottom_k_by_shap": 0.008
+  },
+  {
+   "k_features_removed": 3,
+   "top_k_by_shap": 3.888,
+   "random_k": 1.428,
+   "bottom_k_by_shap": 0.047
+  },
+  {
+   "k_features_removed": 4,
+   "top_k_by_shap": 3.901,
+   "random_k": 1.651,
+   "bottom_k_by_shap": 0.078
+  },
+  {
+   "k_features_removed": 6,
+   "top_k_by_shap": 3.899,
+   "random_k": 2.127,
+   "bottom_k_by_shap": 0.199
+  },
+  {
+   "k_features_removed": 8,
+   "top_k_by_shap": 3.956,
+   "random_k": 2.352,
+   "bottom_k_by_shap": 0.32
+  }
+ ],
+ "efficiency_max_error": 3.552713678800501e-15,
+ "base_value": 12.159,
+ "explain_time_s_per_order": 0.216,
+ "n_explained": 500,
+ "background": 50,
+ "orderings": 12
+}

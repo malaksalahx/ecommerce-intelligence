@@ -1,0 +1,5 @@
+model,roc_auc,roc_auc,f1,f1,recall,recall
+variant,Unnamed: 1_level_2,Unnamed: 2_level_2,Unnamed: 3_level_2,Unnamed: 4_level_2,Unnamed: 5_level_2,Unnamed: 6_level_2
+standard,0.7581,0.7535,0.4546,0.4585,0.5665,0.5487
+none,0.7582,0.7535,0.4549,0.4585,0.5624,0.5487
+minmax,0.758,0.7535,0.456,0.4585,0.5586,0.5487

@@ -1,0 +1,5 @@
+model,roc_auc,roc_auc,f1,f1,recall,recall
+variant,Unnamed: 1_level_2,Unnamed: 2_level_2,Unnamed: 3_level_2,Unnamed: 4_level_2,Unnamed: 5_level_2,Unnamed: 6_level_2
+no PCA,0.7581,0.7535,0.4546,0.4585,0.5665,0.5487
+PCA 95%,0.7528,0.7468,0.4559,0.462,0.5543,0.5233
+PCA 99%,0.7578,0.7435,0.4541,0.4561,0.5632,0.5339

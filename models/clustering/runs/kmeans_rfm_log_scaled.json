@@ -1,0 +1,44 @@
+{
+  "task": "clustering",
+  "family": "kmeans",
+  "extension": false,
+  "params": {
+    "k": 4,
+    "init": "k-means++",
+    "n_init": 10
+  },
+  "description": "Recency standardised; frequency and monetary log1p + standardised -> K-Means++ (k=4).",
+  "input_columns": [
+    "recency",
+    "frequency",
+    "monetary"
+  ],
+  "segment_names": {
+    "2": "Repeat customers",
+    "1": "Inactive customers",
+    "0": "Recent high spenders",
+    "3": "Recent low spenders"
+  },
+  "scores": {
+    "silhouette": 0.36815424807003233,
+    "davies_bouldin": 0.7822518698368766,
+    "calinski_harabasz": 69339.41827178508
+  },
+  "pca_explained_variance": [
+    0.3832,
+    0.3324
+  ],
+  "n_iter": 12,
+  "inertia": 86756.9121525056,
+  "train_time_s": 0.31897276900008364,
+  "size_kb": 367.931640625,
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "file": "kmeans_rfm_log_scaled.joblib",
+  "file_size_kb": 44.8,
+  "name": "KMeans++ (RFM, log-scaled)"
+}

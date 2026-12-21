@@ -1,0 +1,6 @@
+cluster,recency,frequency,monetary,avg_freight_per_order,avg_items_per_order,customers,share_pct,segment
+0,261.44,1.0,307.41,40.15,1.23,21437,23.0,Higher-value single-order customers
+1,193.12,1.0,73.63,15.31,1.02,41667,44.6,Recent low spenders
+2,284.57,1.02,310.53,71.38,3.83,2027,2.2,Large multi-item orders
+3,270.35,2.12,255.11,21.99,1.17,2766,3.0,Repeat customers
+4,466.25,1.0,87.53,16.6,1.04,25461,27.3,Inactive low spenders

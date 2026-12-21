@@ -1,0 +1,5 @@
+scenario,model,roc_auc,pr_auc
+with delivery features (project scenario),LogisticRegression,0.7585,0.4846
+with delivery features (project scenario),RandomForest,0.761,0.5226
+WITHOUT delivery features (pre-delivery),LogisticRegression,0.6217,0.2485
+WITHOUT delivery features (pre-delivery),RandomForest,0.6521,0.2734

@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "cv": "KFold(5, shuffle=True, random_state=42)",
+  "split": "regression_split_indices.csv",
+  "n_dev": 77169,
+  "n_test": 19293,
+  "chosen_preprocessing": {
+    "feat": "plus",
+    "cap": "none",
+    "scaler": "none",
+    "impute": null,
+    "pca": null,
+    "select": null
+  },
+  "selected_model": "HistGB",
+  "best_params": {
+    "Ridge": {
+      "alpha": 10
+    },
+    "Decision Tree": {
+      "max_depth": 12,
+      "min_samples_leaf": 200
+    },
+    "HistGB": {
+      "min_samples_leaf": 50,
+      "max_leaf_nodes": 63,
+      "learning_rate": 0.05,
+      "l2_regularization": 10.0
+    },
+    "AdaBoost": {
+      "estimator__max_depth": 6,
+      "learning_rate": 0.005,
+      "n_estimators": 50
+    }
+  },
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  }
+}

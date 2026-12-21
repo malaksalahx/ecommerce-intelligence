@@ -1,0 +1,53 @@
+{
+  "task": "classification",
+  "family": "boosting",
+  "extension": false,
+  "params": {
+    "n_estimators": 300,
+    "learning_rate": 0.1,
+    "base_max_depth": 3
+  },
+  "threshold_f1_opt": 0.3,
+  "test_thr_050": {
+    "threshold": 0.5,
+    "accuracy": 0.8911099720940828,
+    "precision": 0.7763975155279503,
+    "recall": 0.30662305805396567,
+    "specificity": 0.9857076688943294,
+    "f1": 0.4396248534583822,
+    "f1_macro": 0.6896604050298283,
+    "roc_auc": 0.7539730270717746,
+    "pr_auc": 0.511172095265201,
+    "TN": 14897,
+    "FP": 216,
+    "FN": 1696,
+    "TP": 750
+  },
+  "test_thr_opt": {
+    "threshold": 0.3,
+    "accuracy": 0.8790933424454695,
+    "precision": 0.5907813378302417,
+    "recall": 0.4296811120196239,
+    "specificity": 0.951829550717925,
+    "f1": 0.4975147928994083,
+    "f1_macro": 0.7143968617007319,
+    "roc_auc": 0.7539730270717746,
+    "pr_auc": 0.511172095265201,
+    "TN": 14385,
+    "FP": 728,
+    "FN": 1395,
+    "TP": 1051
+  },
+  "train_time_s": 78.80090428400001,
+  "inference_ms_per_1000": 26.002094937065884,
+  "size_kb": 441.9775390625,
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "file": "adaboost.joblib",
+  "file_size_kb": 120.0,
+  "name": "AdaBoost"
+}

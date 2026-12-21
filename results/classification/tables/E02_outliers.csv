@@ -1,0 +1,4 @@
+model,roc_auc,roc_auc,f1,f1,recall,recall
+variant,Unnamed: 1_level_2,Unnamed: 2_level_2,Unnamed: 3_level_2,Unnamed: 4_level_2,Unnamed: 5_level_2,Unnamed: 6_level_2
+keep outliers,0.7581,0.7535,0.4546,0.4585,0.5665,0.5487
+IQR cap (1.5),0.7578,0.7532,0.4473,0.4613,0.5718,0.5422

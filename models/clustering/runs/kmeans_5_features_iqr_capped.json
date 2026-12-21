@@ -1,0 +1,47 @@
+{
+  "task": "clustering",
+  "family": "kmeans",
+  "extension": false,
+  "params": {
+    "k": 5,
+    "init": "k-means++",
+    "n_init": 10
+  },
+  "description": "IQR-capping of recency, monetary and freight -> StandardScaler -> K-Means++ (k=5).",
+  "input_columns": [
+    "recency",
+    "frequency",
+    "monetary",
+    "avg_freight_per_order",
+    "avg_items_per_order"
+  ],
+  "segment_names": {
+    "3": "Repeat customers",
+    "2": "Large multi-item orders",
+    "0": "Higher-value single-order customers",
+    "1": "Recent low spenders",
+    "4": "Inactive low spenders"
+  },
+  "scores": {
+    "silhouette": 0.3203242572471205,
+    "davies_bouldin": 0.9751484819640215,
+    "calinski_harabasz": 34306.92432369085
+  },
+  "pca_explained_variance": [
+    0.3426,
+    0.2064
+  ],
+  "n_iter": 8,
+  "inertia": 188985.02751641307,
+  "train_time_s": 0.4098776729999827,
+  "size_kb": 366.6259765625,
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "file": "kmeans_5_features_iqr_capped.joblib",
+  "file_size_kb": 46.0,
+  "name": "KMeans++ (5 features, IQR-capped)"
+}

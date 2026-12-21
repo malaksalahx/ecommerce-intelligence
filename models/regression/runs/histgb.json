@@ -1,0 +1,30 @@
+{
+  "task": "regression",
+  "family": "boosting",
+  "extension": true,
+  "params": {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 63,
+    "min_samples_leaf": 50,
+    "l2_regularization": 10.0,
+    "early_stopping": true
+  },
+  "test": {
+    "MAE": 4.7033368247267635,
+    "MSE": 55.583146055759705,
+    "RMSE": 7.455410522282438,
+    "R2": 0.3622854345750185
+  },
+  "train_time_s": 6.418605361999994,
+  "inference_ms_per_1000": 13.909308350177845,
+  "size_kb": 1315.0791015625,
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "file": "histgb.joblib",
+  "file_size_kb": 582.4,
+  "name": "HistGB"
+}

@@ -1,0 +1,5 @@
+run,roc_auc,pr_auc,f1,recall,specificity
+B0 baseline|LogReg,0.7581,0.4843,0.4546,0.5665,0.8502
+combined|LogReg,0.7581,0.4843,0.4546,0.5665,0.8502
+B0 baseline|DecTree,0.7535,0.5011,0.4585,0.5487,0.8631
+combined|DecTree,0.7535,0.5011,0.4585,0.5487,0.8631

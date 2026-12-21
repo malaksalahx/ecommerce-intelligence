@@ -1,0 +1,37 @@
+case,feature,value,shapley,predicted_P_negative,actual,base
+"Negative review, confidently flagged (true positive)",delay_days,23.086238425925927,0.3051,0.983,1,0.345
+"Negative review, confidently flagged (true positive)",delivery_days,43.66821759259259,0.1719,0.983,1,0.345
+"Negative review, confidently flagged (true positive)",is_late,1,0.128,0.983,1,0.345
+"Negative review, confidently flagged (true positive)",customer_state,RJ,0.0177,0.983,1,0.345
+"Negative review, confidently flagged (true positive)",purchase_month,3,0.0069,0.983,1,0.345
+"Negative review, confidently flagged (true positive)",is_multi_item_order,0,-0.0054,0.983,1,0.345
+"Negative review, confidently flagged (true positive)",payment_value,219.18,0.005,0.983,1,0.345
+"Negative review, confidently flagged (true positive)",item_count,1.0,-0.0047,0.983,1,0.345
+"Negative review, confidently flagged (true positive)",other,,0.0136,0.983,1,0.345
+"Negative review, missed by the model (false negative)",delivery_days,5.280567129629629,-0.0449,0.134,1,0.345
+"Negative review, missed by the model (false negative)",is_multi_item_order,0,-0.0192,0.134,1,0.345
+"Negative review, missed by the model (false negative)",total_freight,21.57,-0.0192,0.134,1,0.345
+"Negative review, missed by the model (false negative)",is_late,0,-0.0176,0.134,1,0.345
+"Negative review, missed by the model (false negative)",item_count,1.0,-0.0154,0.134,1,0.345
+"Negative review, missed by the model (false negative)",total_price,105.0,-0.0151,0.134,1,0.345
+"Negative review, missed by the model (false negative)",avg_item_price,105.0,-0.015,0.134,1,0.345
+"Negative review, missed by the model (false negative)",avg_freight_per_item,21.57,-0.014,0.134,1,0.345
+"Negative review, missed by the model (false negative)",other,,-0.0507,0.134,1,0.345
+"Positive review, wrongly flagged (false positive)",delay_days,15.935011574074077,0.2966,0.979,0,0.345
+"Positive review, wrongly flagged (false positive)",delivery_days,37.00563657407408,0.1651,0.979,0,0.345
+"Positive review, wrongly flagged (false positive)",is_late,1,0.1349,0.979,0,0.345
+"Positive review, wrongly flagged (false positive)",customer_state,RJ,0.0191,0.979,0,0.345
+"Positive review, wrongly flagged (false positive)",purchase_month,2,0.0087,0.979,0,0.345
+"Positive review, wrongly flagged (false positive)",avg_item_price,89.9,0.0068,0.979,0,0.345
+"Positive review, wrongly flagged (false positive)",is_multi_item_order,0,-0.0062,0.979,0,0.345
+"Positive review, wrongly flagged (false positive)",item_count,1.0,-0.0051,0.979,0,0.345
+"Positive review, wrongly flagged (false positive)",other,,0.0133,0.979,0,0.345
+"Positive review, typical (true negative)",is_late,0,-0.0166,0.28,0,0.345
+"Positive review, typical (true negative)",is_multi_item_order,0,-0.0142,0.28,0,0.345
+"Positive review, typical (true negative)",item_count,1.0,-0.011,0.28,0,0.345
+"Positive review, typical (true negative)",delay_days,-0.3988425925925926,0.0108,0.28,0,0.345
+"Positive review, typical (true negative)",freight_to_price_ratio,0.0409406345646837,0.01,0.28,0,0.345
+"Positive review, typical (true negative)",total_price,329.99,-0.0093,0.28,0,0.345
+"Positive review, typical (true negative)",avg_item_price,329.99,-0.0092,0.28,0,0.345
+"Positive review, typical (true negative)",total_freight,13.51,-0.0091,0.28,0,0.345
+"Positive review, typical (true negative)",other,,-0.0161,0.28,0,0.345

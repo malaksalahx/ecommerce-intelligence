@@ -1,0 +1,6 @@
+purchase_year,purchase_month,purchase_dayofweek,purchase_hour,approval_time_minutes,estimated_delivery_days,item_count,total_freight,unique_products,unique_sellers,customer_state
+2018,2,4,10,9.3,24.579016203703706,1.0,15.1,1.0,1.0,RJ
+2017,12,2,19,18.5,25.187708333333333,1.0,15.11,1.0,1.0,SP
+2017,12,4,18,9.866666666666667,32.23224537037037,1.0,15.14,1.0,1.0,PR
+2018,5,4,9,10.816666666666666,23.62364583333333,1.0,19.67,1.0,1.0,SP
+2018,8,0,21,19.33333333333333,3.1035185185185186,1.0,40.75,1.0,1.0,SP

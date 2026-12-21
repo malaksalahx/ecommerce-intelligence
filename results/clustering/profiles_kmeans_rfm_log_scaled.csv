@@ -1,0 +1,5 @@
+cluster,recency,frequency,monetary,customers,share_pct,segment
+0,210.98,1.0,250.98,32407,34.7,Recent high spenders
+1,476.05,1.0,109.92,27127,29.1,Inactive customers
+2,269.91,2.11,260.05,2801,3.0,Repeat customers
+3,204.36,1.0,44.41,31023,33.2,Recent low spenders

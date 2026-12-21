@@ -1,0 +1,28 @@
+{
+  "task": "regression",
+  "family": "boosting",
+  "extension": false,
+  "params": {
+    "base_max_depth": 6,
+    "n_estimators": 50,
+    "learning_rate": 0.005
+  },
+  "test": {
+    "MAE": 4.990749864773811,
+    "MSE": 60.984321851223626,
+    "RMSE": 7.809245920780292,
+    "R2": 0.3003168574143653
+  },
+  "train_time_s": 29.606349471000044,
+  "inference_ms_per_1000": 8.040068263101901,
+  "size_kb": 442.0087890625,
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "file": "adaboost.joblib",
+  "file_size_kb": 163.5,
+  "name": "AdaBoost"
+}

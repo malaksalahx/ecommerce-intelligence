@@ -1,0 +1,24 @@
+{
+  "task": "regression",
+  "family": "linear",
+  "extension": false,
+  "params": {},
+  "test": {
+    "MAE": 5.0874250522635425,
+    "MSE": 62.00179450462057,
+    "RMSE": 7.87412182434464,
+    "R2": 0.2886432265201745
+  },
+  "train_time_s": 0.35572723499996073,
+  "inference_ms_per_1000": 1.7559365054673284,
+  "size_kb": 5.5166015625,
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "file": "linear_regression.joblib",
+  "file_size_kb": 2.8,
+  "name": "Linear Regression"
+}

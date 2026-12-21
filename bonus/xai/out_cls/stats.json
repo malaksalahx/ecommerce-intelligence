@@ -1,0 +1,83 @@
+{
+ "refit_test_roc_auc": 0.757,
+ "refit_test_pr_auc": 0.5094,
+ "refit_at_thr_0.64": {
+  "TP": 996,
+  "FP": 572,
+  "FN": 1450,
+  "TN": 14541,
+  "recall": 0.407,
+  "specificity": 0.962,
+  "precision": 0.635
+ },
+ "top10": {
+  "delivery_days": 0.0457,
+  "delay_days": 0.0366,
+  "is_late": 0.0242,
+  "is_multi_item_order": 0.0235,
+  "item_count": 0.0192,
+  "customer_state": 0.009,
+  "total_freight": 0.0075,
+  "avg_freight_per_item": 0.0073,
+  "unique_products": 0.0057,
+  "purchase_month": 0.0055
+ },
+ "delivery_features_share_of_total_abs_shap": 0.458,
+ "spearman_vs_permutation_importance": 0.72,
+ "stability_global_spearman": 0.931,
+ "stability_local_pearson_median": 0.958,
+ "stability_top3_overlap_mean": 0.792,
+ "pdp_features": [
+  "delivery_days",
+  "delay_days",
+  "item_count"
+ ],
+ "pdp_vs_shap_correlation": {
+  "delivery_days": 0.999,
+  "delay_days": 0.999,
+  "item_count": 1.0
+ },
+ "deletion": [
+  {
+   "k_features_removed": 1,
+   "top_k_by_shap": 0.0755,
+   "random_k": 0.0126,
+   "bottom_k_by_shap": 0.0002
+  },
+  {
+   "k_features_removed": 2,
+   "top_k_by_shap": 0.1002,
+   "random_k": 0.0224,
+   "bottom_k_by_shap": 0.0003
+  },
+  {
+   "k_features_removed": 3,
+   "top_k_by_shap": 0.1122,
+   "random_k": 0.0266,
+   "bottom_k_by_shap": 0.0006
+  },
+  {
+   "k_features_removed": 4,
+   "top_k_by_shap": 0.1195,
+   "random_k": 0.0375,
+   "bottom_k_by_shap": 0.005
+  },
+  {
+   "k_features_removed": 6,
+   "top_k_by_shap": 0.1271,
+   "random_k": 0.0519,
+   "bottom_k_by_shap": 0.0117
+  },
+  {
+   "k_features_removed": 8,
+   "top_k_by_shap": 0.13,
+   "random_k": 0.0587,
+   "bottom_k_by_shap": 0.0154
+  }
+ ],
+ "efficiency_max_error": 1.1102230246251565e-16,
+ "base_value": 0.3453,
+ "explain_time_s_per_order": 0.187,
+ "mean_pred_prob_test": 0.352,
+ "true_neg_rate_test": 0.139
+}
